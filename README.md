@@ -36,7 +36,7 @@ The main window groups every task in one place. You create receiving addresses, 
 
 Wallet encryption protects the keys on disk with a passphrase, and secure messages let two wallet users exchange encrypted notes. The same window carries the tools that keep a wallet healthy: the restore wizard, the staking status panel, transaction tools, the log viewer and the record export.
 
-## Wallet tasks, step by step
+## Wallet tasks, step by step.
 
 - **Download the right file.** The <a href="https://github.com/bitcoinplus-coin/bitcoin-plus-wallet/blob/HEAD/bitcoin-plus-wallet-download-guide.md">Bitcoin Plus wallet download guide</a> lists the Windows .exe, macOS .dmg and Linux .tar.gz files from the official release and shows the checksum command for each one.
 - **Finish the first setup.** The <a href="https://github.com/bitcoinplus-coin/bitcoin-plus-wallet/blob/HEAD/bitcoin-plus-wallet-install-setup.md">Bitcoin Plus wallet setup checklist</a> walks through the first launch, the data folder and the first block sync.
